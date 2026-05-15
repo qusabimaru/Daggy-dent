@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body { @apply font-sans text-dark bg-cream; margin: 0; line-height: 1.55; }
+  *, *::before, *::after { box-sizing: border-box; outline: none; }
+  *:focus-visible { outline: 2px solid #2B6B5E; outline-offset: 3px; border-radius: 3px; }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  ::selection { background: #2B6B5E; color: #F7F4EF; }
+  h1,h2,h3,h4 { font-weight: 400; }
+}
+
+@layer components {
+  .wrap { @apply max-w-site mx-auto px-5 sm:px-8 xl:px-10; }
+
+  /* serif display */
+  .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; letter-spacing: 0.01em; }
+
+  /* buttons */
+  .btn { @apply inline-flex items-center justify-center gap-2 font-sans font-medium transition-all duration-200 active:scale-[.98]; }
+  .btn-dark {
+    @apply btn h-12 px-7 bg-dark text-cream text-[14px] tracking-wide rounded-full
+           hover:bg-accent;
+  }
+  .btn-outline {
+    @apply btn h-12 px-7 text-dark text-[14px] tracking-wide rounded-full
+           border border-cream-3 hover:border-dark hover:bg-cream-2;
+  }
+  .btn-accent {
+    @apply btn h-12 px-7 bg-accent text-cream text-[14px] tracking-wide rounded-full
+           hover:bg-accent-2;
+  }
+
+  /* eyebrow label */
+  .label {
+    @apply inline-flex items-center gap-2.5 text-[11px] font-sans font-semibold
+           uppercase tracking-[.16em] text-dark-3;
+  }
+  .label-accent { @apply label text-accent; }
+
+  /* thin divider */
+  .divider { @apply border-t border-cream-3; }
+}
+
+/* scrollbar */
+html { scrollbar-width: thin; scrollbar-color: #C8C4BC transparent; }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: #C8C4BC; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #8A8784; }
+.no-scroll { overflow: hidden; }

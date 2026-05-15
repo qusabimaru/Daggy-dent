@@ -1,0 +1,32 @@
+export const doctors = [
+  {
+    id: 1,
+    name: 'Зарема Дагестанова',
+    role: 'Главный врач · терапевт-стоматолог',
+    years: 14,
+    bio: 'Специализируется на терапии и эстетических реставрациях. Пациенты приводят детей и переходят целыми семьями.',
+    education: 'УГМУ, ординатура. Стажировки в Москве и Будапеште.',
+    photo: '/images/Aw2Gj08HD3ZCv81xq3vbPCRiEGhKJe2To8Fk7v7pibBThMjEnlUFoj1zcnN4ar_HuFvKPogr8Qt9f534RNs-gm0S.jpg',
+    initials: 'ЗД',
+  },
+  {
+    id: 2,
+    name: 'Руслан Алиев',
+    role: 'Хирург-стоматолог',
+    years: 9,
+    bio: 'Удаления любой сложности, включая ретинированные зубы мудрости. Работает быстро и аккуратно.',
+    education: 'УГМУ, курс по сложной хирургии — СПбГМУ.',
+    photo: '/images/Dv26INUA1bzuTzi418FW8MYXD3qNdNZCUdsgOtmayiiizQGtxPo3iK0Fz2VVpQ1i3A4kG7dlc3LKrZjUQtVVlD1A.jpg',
+    initials: 'РА',
+  },
+  {
+    id: 3,
+    name: 'Патимат Магомедова',
+    role: 'Ортопед · терапевт',
+    years: 11,
+    bio: 'Занимается протезированием и восстановлением. Подбирает решение под бюджет — без избыточных конструкций.',
+    education: 'УГМУ, цифровая ортопедия — Москва.',
+    photo: '/images/srpqxG8L-2lScgTBWG3V4vbsE4-BS9O-4G_0sL4PssSMsMPOgmTnjr7GT5D6GRzUOaUOX3l1NI6YfjOwq3JY_wau.jpg',
+    initials: 'ПМ',
+  },
+]
