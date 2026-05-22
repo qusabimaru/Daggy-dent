@@ -77,7 +77,7 @@ export default function BeforeAfter({ onBooking }) {
           <div className="lg:col-span-5 flex flex-col gap-4">
             {cases.map((item, i) => (
               <button key={item.id} onClick={() => setActive(i)}
-                className={`text-left p-5 border transition-all duration-200
+                className={`text-left p-5 border rounded-2xl transition-all duration-200
                   ${active===i ? 'border-accent bg-cream' : 'border-cream-3 bg-cream hover:border-dark-4'}`}>
                 <span className={`text-[11px] font-semibold uppercase tracking-[.12em] ${active===i ? 'text-accent' : 'text-dark-4'}`}>
                   {item.tag}
@@ -85,7 +85,7 @@ export default function BeforeAfter({ onBooking }) {
                 <p className="serif text-[18px] text-dark mt-1">{item.title}</p>
               </button>
             ))}
-            <div className="p-5 bg-cream border border-cream-3 mt-2">
+            <div className="p-5 bg-cream border border-cream-3 mt-2 rounded-2xl">
               <p className="text-[14px] text-dark-2 leading-[1.65]">{c.desc}</p>
             </div>
             <button onClick={onBooking} className="btn-dark w-full mt-2">

@@ -44,7 +44,7 @@ export default function Process({ onBooking }) {
           {steps.map((s) => (
             <article key={s.num}
               className="flex-shrink-0 w-[260px] sm:w-[300px] bg-cream-2 border border-cream-3
-                         p-7 flex flex-col justify-between gap-8
+                         rounded-2xl p-7 flex flex-col justify-between gap-8
                          hover:border-accent/40 transition-colors duration-200 group">
               <div className="flex items-start justify-between">
                 <span className="font-mono text-[11px] tracking-widest text-dark-4">{s.num}</span>
@@ -65,7 +65,7 @@ export default function Process({ onBooking }) {
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center
-                        justify-between gap-4 p-6 lg:p-8 bg-cream-2 border border-cream-3">
+                        justify-between gap-4 p-6 lg:p-8 bg-cream-2 border border-cream-3 rounded-2xl">
           <p className="text-[15px] text-dark">
             Готовы к первому шагу?{' '}
             <span className="text-dark-3">Запись ни к чему не обязывает.</span>

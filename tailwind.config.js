@@ -4,18 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream:   '#F7F4EF',   // warm page background
-        'cream-2': '#EDE9E1', // slightly deeper surface
-        'cream-3': '#E2DDD4', // borders, dividers
-        dark:    '#1C1C1A',   // near-black text
-        'dark-2': '#4A4845',  // secondary text
-        'dark-3': '#8A8784',  // muted text
-        'dark-4': '#B8B5B1',  // placeholder
-        accent:  '#2B6B5E',   // deep teal-green (own identity vs Kuindzhi)
-        'accent-2': '#1F5047',// hover
-        'accent-bg': '#EAF2F0',// tint
-        'accent-line': '#C0D9D4',
-        gold:    '#C4A35A',   // warm gold accent for premium feel
+        cream:     '#F4F8F7',   // light teal-tinted base
+        'cream-2': '#EBF2F0',   // slightly deeper surface
+        'cream-3': '#D6E6E2',   // borders, dividers
+        dark:      '#0F1F1C',   // near-black with green tint
+        'dark-2':  '#2E4A45',   // secondary text
+        'dark-3':  '#6B8C87',   // muted text
+        'dark-4':  '#A8C0BC',   // placeholder
+        accent:    '#2B6B5E',   // deep teal-green
+        'accent-2':'#1F5047',   // hover
+        'accent-bg':'#D6EDE9',  // tint
+        'accent-line':'#A8D4CE',
+        gold:      '#C4A35A',   // warm gold accent
       },
       fontFamily: {
         serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],

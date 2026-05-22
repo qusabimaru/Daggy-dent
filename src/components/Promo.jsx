@@ -33,6 +33,13 @@ export default function Promo({ onBooking }) {
             <p className="text-[11px] text-cream/30 text-center leading-relaxed">
               Только для новых пациентов · Запись обязательна
             </p>
+            <div className="flex items-center justify-center gap-2 mt-1">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-gold" />
+              </span>
+              <p className="text-[11px] text-cream/40">Осталось 3 места на этой неделе</p>
+            </div>
           </div>
         </div>
       </div>

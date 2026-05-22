@@ -8,7 +8,6 @@ import BeforeAfter from './components/BeforeAfter'
 import Process from './components/Process'
 import Doctors from './components/Doctors'
 import Certificates from './components/Certificates'
-import Prices from './components/Prices'
 import Reviews from './components/Reviews'
 import FAQ from './components/FAQ'
 import Contacts from './components/Contacts'
@@ -17,6 +16,7 @@ import BookingModal from './components/BookingModal'
 import WhatsAppButton from './components/WhatsAppButton'
 import CookieBanner from './components/CookieBanner'
 import ScrollToTop from './components/ScrollToTop'
+import Equipment from './components/Equipment'
 import NotFound from './components/NotFound'
 
 function useRoute() {
@@ -65,7 +65,7 @@ export default function App() {
         <Process onBooking={openBooking} />
         <Doctors onBooking={openBooking} />
         <Certificates />
-        <Prices onBooking={openBooking} />
+        <Equipment />
         <Reviews />
         <FAQ onBooking={openBooking} />
         <Contacts onBooking={openBooking} />

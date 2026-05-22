@@ -3,7 +3,6 @@ import { useState, useEffect } from 'react'
 const nav = [
   { label: 'Услуги',     href: '#services' },
   { label: 'Врачи',      href: '#doctors'  },
-  { label: 'Цены',       href: '#prices'   },
   { label: 'Результаты', href: '#results'  },
   { label: 'Отзывы',     href: '#reviews'  },
   { label: 'Контакты',   href: '#contacts' },

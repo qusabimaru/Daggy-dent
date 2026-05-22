@@ -18,7 +18,7 @@ export default function Contacts({ onBooking }) {
           {/* Info */}
           <div className="lg:col-span-5 flex flex-col gap-4">
             {/* Address */}
-            <div className="p-6 bg-cream-2 border border-cream-3">
+            <div className="p-6 bg-cream-2 border border-cream-3 rounded-2xl">
               <p className="label mb-3">Адрес</p>
               <p className="serif text-[20px] text-dark leading-snug">
                 ул. Сортировочная, 13<br />Екатеринбург
@@ -34,7 +34,7 @@ export default function Contacts({ onBooking }) {
             </div>
 
             {/* Phone */}
-            <div className="p-6 bg-cream-2 border border-cream-3">
+            <div className="p-6 bg-cream-2 border border-cream-3 rounded-2xl">
               <p className="label mb-3">Телефон</p>
               <a href="tel:+79120505066"
                 className="serif text-[28px] text-dark hover:text-accent transition-colors leading-none block">
@@ -56,7 +56,7 @@ export default function Contacts({ onBooking }) {
             </div>
 
             {/* Hours */}
-            <div className="p-6 bg-cream-2 border border-cream-3">
+            <div className="p-6 bg-cream-2 border border-cream-3 rounded-2xl">
               <p className="label mb-4">Режим работы</p>
               <ul className="space-y-2.5">
                 {hours.map(([d,t]) => (
@@ -78,7 +78,7 @@ export default function Contacts({ onBooking }) {
 
           {/* Map */}
           <div className="lg:col-span-7">
-            <div className="relative h-[400px] lg:h-full min-h-[500px] border border-cream-3 overflow-hidden bg-cream-2">
+            <div className="relative h-[400px] lg:h-full min-h-[500px] border border-cream-3 overflow-hidden bg-cream-2 rounded-2xl">
               <iframe
                 title="Карта — Дэги-Дэнт"
                 src="https://yandex.ru/map-widget/v1/?ll=60.612200%2C56.851900&z=16&pt=60.612200%2C56.851900%2Cpm2rdm"

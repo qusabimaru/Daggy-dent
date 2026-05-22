@@ -1,7 +1,7 @@
 const year = new Date().getFullYear()
 const links = [
   {label:'Услуги',href:'#services'},{label:'Врачи',href:'#doctors'},
-  {label:'Цены',href:'#prices'},{label:'Результаты',href:'#results'},
+  {label:'Результаты',href:'#results'},
   {label:'Отзывы',href:'#reviews'},{label:'Контакты',href:'#contacts'},
 ]
 

@@ -14,7 +14,7 @@ export default function Hero({ onBooking }) {
 
       {/* Overlay */}
       <div
-        className="absolute inset-0 bg-dark/75"
+        className="absolute inset-0 bg-[#1C1C1A]/75"
         aria-hidden="true"
       />
 
